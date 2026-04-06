@@ -24,3 +24,40 @@
     <text x="400" y="174" text-anchor="middle" fill="#3fb950" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12">Netherlands 🇳🇱</text>
   </svg>
 </p>
+
+<p align="center">
+  <em>We build tools and frameworks that automate quality assurance — from element interaction libraries to full end-to-end test orchestration. Our open-source packages help teams write reliable, maintainable Playwright tests at scale.</em>
+</p>
+
+---
+
+<h3 align="center">Featured Projects</h3>
+
+<table align="center">
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📦 <a href="https://github.com/civitas-cerebrum/element-interactions">element-interactions</a></h4>
+      <p>A robust set of Playwright steps for readable interaction and assertions.</p>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+      <img src="https://img.shields.io/github/stars/civitas-cerebrum/element-interactions?style=flat-square&color=yellow" alt="Stars"/>
+    </td>
+    <td width="50%" valign="top">
+      <h4>📦 <a href="https://github.com/civitas-cerebrum/wasapi">wasapi</a></h4>
+      <p>API integration &amp; testing simplified.</p>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📦 <a href="https://github.com/civitas-cerebrum/email-client">email-client</a></h4>
+      <p>A highly robust, zero-dependency SMTP/IMAP email client built for E2E automation.</p>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+    </td>
+    <td width="50%" valign="top">
+      <h4>📦 <a href="https://github.com/civitas-cerebrum/vue-test-app">vue-test-app</a></h4>
+      <p>A comprehensive Vue 3 testing environment for UI components, widgets, and layout tools.</p>
+      <img src="https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue"/>
+      <img src="https://img.shields.io/github/stars/civitas-cerebrum/vue-test-app?style=flat-square&color=yellow" alt="Stars"/>
+    </td>
+  </tr>
+</table>
