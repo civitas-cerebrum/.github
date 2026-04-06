@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/236817994?v=4" width="80" alt="Civitas Cerebrum"/>
-</p>
-
-<p align="center">
   <img src="../assets/banner.svg" alt="Civitas Cerebrum — Automating Quality Assurance Processes" width="800"/>
 </p>
 
@@ -18,10 +14,6 @@
   <a href="https://github.com/civitas-cerebrum/element-interactions">
     <img src="../assets/projects.svg" alt="Featured Projects" width="800"/>
   </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/civitas-cerebrum/element-interactions">element-interactions</a> · <a href="https://github.com/civitas-cerebrum/wasapi">wasapi</a> · <a href="https://github.com/civitas-cerebrum/email-client">email-client</a> · <a href="https://github.com/civitas-cerebrum/vue-test-app">vue-test-app</a>
 </p>
 
 <br/>
