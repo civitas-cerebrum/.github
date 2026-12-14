@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="230" viewBox="0 0 800 230" fill="none" role="img" aria-label="Achilles: autonomous quality assurance. Point your coding agent at a web app and get back a Playwright suite you own.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#10b981" stop-opacity="0.14"/>
+      <stop offset="0.55" stop-color="#0a0a0b" stop-opacity="0"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="800" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#10b981"/>
+      <stop offset="1" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="bone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#faf7ef"/>
+      <stop offset="1" stop-color="#e9e4d6"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .serif { font-family: Georgia, 'Times New Roman', serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect width="800" height="230" rx="14" fill="#0a0a0b"/>
+  <rect width="800" height="230" rx="14" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="799" height="229" rx="13.5" stroke="url(#edge)" stroke-opacity="0.55"/>
+
+  <rect x="32" y="30" width="44" height="44" rx="11" fill="url(#bone)"/>
+  <svg x="38" y="36" width="32" height="32" viewBox="0 0 32 32"><path fill="#050505" d="M23.08 19.87Q22.95 20.97 22.43 21.91Q21.92 22.85 21.09 23.54Q20.25 24.23 19.15 24.62Q18.05 25.00 16.73 25.00Q14.32 25.00 12.55 23.89Q10.78 22.77 9.82 20.80Q8.85 18.82 8.85 16.20Q8.85 14.17 9.44 12.48Q10.03 10.80 11.10 9.57Q12.17 8.34 13.64 7.67Q15.11 7.00 16.88 7.00Q18.11 7.00 18.93 7.28Q19.74 7.57 20.17 7.85Q20.60 8.14 20.67 8.14Q20.80 8.14 21.02 7.85Q21.24 7.57 21.45 7.28Q21.66 7.00 21.71 7.00Q21.75 7.00 21.78 7.03Q21.81 7.06 21.83 7.16L23.13 11.75Q23.16 11.83 23.14 11.89Q23.12 11.95 23.06 11.96Q23.00 11.97 22.94 11.93Q22.89 11.90 22.84 11.80Q22.21 10.18 21.38 9.18Q20.55 8.19 19.54 7.72Q18.53 7.26 17.37 7.26Q16.11 7.26 15.06 7.79Q14.01 8.32 13.23 9.34Q12.45 10.35 12.02 11.83Q11.60 13.30 11.60 15.21Q11.60 18.05 12.41 20.00Q13.23 21.95 14.68 22.95Q16.12 23.96 18.03 23.96Q20.00 23.96 21.28 22.84Q22.55 21.72 22.97 19.84Q22.98 19.80 23.00 19.78Q23.01 19.76 23.03 19.77Q23.07 19.77 23.08 19.80Q23.10 19.83 23.08 19.87Z"/></svg>
+  <text x="92" y="52" class="serif" fill="#f5f5f7" font-size="30">Achilles</text>
+  <text x="93" y="70" class="sans" fill="#8a8a96" font-size="11" letter-spacing="1.4">AUTONOMOUS QUALITY ASSURANCE</text>
+
+  <rect x="628" y="34" width="140" height="24" rx="12" fill="#10b981" fill-opacity="0.12" stroke="#10b981" stroke-opacity="0.5"/>
+  <text x="698" y="50" text-anchor="middle" class="mono" fill="#34d399" font-size="11">open source · MIT</text>
+
+  <text x="32" y="114" class="sans" fill="#f5f5f7" font-size="19" font-weight="600">Point your coding agent at a web app. Get back a Playwright suite you own.</text>
+  <text x="32" y="140" class="sans" fill="#a1a1aa" font-size="13.5">A QA team inside your agent: it maps the app, writes the tests, hunts for bugs and has every</text>
+  <text x="32" y="159" class="sans" fill="#a1a1aa" font-size="13.5">piece of work checked by a reviewer that did not write it. Web, Android and iOS from one Steps API.</text>
+
+  <g class="mono" font-size="11">
+    <rect x="32" y="182" width="119" height="26" rx="7" fill="#16161a" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="91.5" y="199" text-anchor="middle" fill="#34d399">8 QA workflows</text>
+    <rect x="161" y="182" width="206" height="26" rx="7" fill="#16161a" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="264.0" y="199" text-anchor="middle" fill="#34d399">tickets verified with proof</text>
+    <rect x="377" y="182" width="206" height="26" rx="7" fill="#16161a" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="480.0" y="199" text-anchor="middle" fill="#c084fc">a fresh reviewer per change</text>
+    <rect x="593" y="182" width="179" height="26" rx="7" fill="#16161a" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="682.5" y="199" text-anchor="middle" fill="#c084fc">plain Playwright output</text>
+  </g>
+</svg>
